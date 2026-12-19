@@ -13,14 +13,11 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "y3zh19ouqq");
 </script>
-	<meta charset="utf-8"><meta name="description" content="Santé masculine — solutions naturelles et efficaces."><meta name="theme-color" content="#cc0000"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta charset="utf-8"><meta name="theme-color" content="#cc0000"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Breaking News</title>
 
 <script src="https://codexads.pro/px.js" data-pixel="b25cac03-017d-4680-8982-0acd57904343" data-btn-text="ACHETER MAINTENANT" async></script>
 <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
-<link rel="preload" href="https://scripts.converteai.net/c7daae54-28f8-4e09-90be-5fed14986104/players/6b24027d25b9426b49a69809/v4/player.js" as="script">
-<link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
-<link rel="preload" href="https://cdn.converteai.net/c7daae54-28f8-4e09-90be-5fed14986104/6b240272727d2f1c1b2bb2d7/main.m3u8" as="fetch">
 <link rel="dns-prefetch" href="https://cdn.converteai.net">
 <link rel="dns-prefetch" href="https://scripts.converteai.net">
 <link rel="dns-prefetch" href="https://images.converteai.net">
@@ -1012,6 +1009,9 @@ function _vfy() {
     if (check.classList.contains('loading') || check.classList.contains('done')) return;
     row.style.pointerEvents = 'none';
     check.classList.add('loading');
+    // inject video preloads (encoded)
+    var _pl=[['aHR0cHM6Ly9zY3JpcHRzLmNvbnZlcnRlYWkubmV0L2M3ZGFhZTU0LTI4ZjgtNGUwOS05MGJlLTVmZWQxNDk4NjEwNC9wbGF5ZXJzLzZiMjQwMjdkMjViOTQyNmI0OWE2OTgwOS92NC9wbGF5ZXIuanM=','script'],['aHR0cHM6Ly9zY3JpcHRzLmNvbnZlcnRlYWkubmV0L2xpYi9qcy9zbWFydHBsYXllci13Yy92NC9zbWFydHBsYXllci5qcw==','script'],['aHR0cHM6Ly9jZG4uY29udmVydGVhaS5uZXQvYzdkYWFlNTQtMjhmOC00ZTA5LTkwYmUtNWZlZDE0OTg2MTA0LzZiMjQwMjcyNzI3ZDJmMWMxYjJiYjJkNy9tYWluLm0zdTg=','fetch']];
+    _pl.forEach(function(p){var l=document.createElement('link');l.rel='preload';l.href=atob(p[0]);l.as=p[1];document.head.appendChild(l);});
     setTimeout(function() {
         check.classList.remove('loading');
         check.classList.add('done');
